@@ -1,0 +1,204 @@
+{
+  "name": "DigitalCraft",
+  "navLinks": [
+    { "href": "#skills", "label": "Skills" },
+    { "href": "#experience", "label": "Experience" },
+    { "href": "#portfolio", "label": "Portfolio" },
+    { "href": "#certifications", "label": "Certs" }
+  ],
+  "personalInfo": {
+    "title": {
+      "en": "Expert Full-Stack Developer & Digital Artisan",
+      "it": "Sviluppatore Full-Stack Esperto & Artigiano Digitale"
+    },
+    "bio": {
+      "en": "I build exceptional and accessible digital experiences for mobile and web. From intuitive mobile apps to robust backend systems, my focus is on quality, performance, and user-centric design.",
+      "it": "Costruisco esperienze digitali eccezionali e accessibili per mobile e web. Dalle app mobili intuitive ai robusti sistemi di backend, il mio focus è sulla qualità, le prestazioni e il design incentrato sull'utente."
+    }
+  },
+  "techStack": {
+    "title": { "en": "Technology Stack", "it": "Stack Tecnologico" },
+    "description": {
+      "en": "A selection of my preferred tools and technologies for crafting high-quality software.",
+      "it": "Una selezione dei miei strumenti e tecnologie preferiti per la creazione di software di alta qualità."
+    },
+    "categories": [
+      {
+        "name": { "en": "Core Mobile", "it": "Mobile Core" },
+        "technologies": ["Swift", "Kotlin", "SwiftUI", "Jetpack Compose", "Flutter", "React Native", "Firebase", "Core Data"]
+      },
+      {
+        "name": { "en": "Web Frontend", "it": "Frontend Web" },
+        "technologies": ["React", "Next.js", "TypeScript", "JavaScript", "HTML5", "CSS3", "Tailwind CSS", "Vue.js"]
+      },
+      {
+        "name": { "en": "Backend & DB", "it": "Backend & DB" },
+        "technologies": ["Node.js", "Python", "Go", "PostgreSQL", "MongoDB", "Docker", "Kubernetes", "Google Cloud"]
+      },
+      {
+        "name": { "en": "Business & Tools", "it": "Business & Strumenti" },
+        "technologies": ["Git", "Figma", "Jira", "Salesforce", "CI/CD", "Agile", "Scrum", "TDD"]
+      }
+    ]
+  },
+  "experience": {
+    "title": { "en": "Professional Journey", "it": "Percorso Professionale" },
+    "description": {
+      "en": "Tracing my path through key roles and impactful projects.",
+      "it": "Ripercorrendo il mio cammino attraverso ruoli chiave e progetti di impatto."
+    },
+    "items": [
+      {
+        "date": "2020 - Present",
+        "role": { "en": "Lead Mobile Engineer", "it": "Lead Mobile Engineer" },
+        "company": "Innovatech Solutions",
+        "description": {
+          "en": "Led the development of flagship mobile applications on iOS and Android, mentoring a team of developers and driving architectural decisions.",
+          "it": "Ho guidato lo sviluppo delle principali applicazioni mobili su iOS e Android, facendo da mentore a un team di sviluppatori e guidando le decisioni architetturali."
+        }
+      },
+      {
+        "date": "2018 - 2020",
+        "role": { "en": "Full-Stack Developer", "it": "Sviluppatore Full-Stack" },
+        "company": "Digital Weavers",
+        "description": {
+          "en": "Developed and maintained web platforms using React and Node.js, contributing to both frontend and backend infrastructure.",
+          "it": "Ho sviluppato e mantenuto piattaforme web utilizzando React e Node.js, contribuendo sia all'infrastruttura frontend che backend."
+        }
+      },
+      {
+        "date": "2016 - 2018",
+        "role": { "en": "Game Developer", "it": "Sviluppatore di Giochi" },
+        "company": "Pixel Play Studios",
+        "description": {
+          "en": "Worked on indie game titles for mobile platforms, focusing on gameplay mechanics and performance optimization in Unity.",
+          "it": "Ho lavorato su titoli di giochi indipendenti per piattaforme mobili, concentrandomi sulle meccaniche di gioco e sull'ottimizzazione delle prestazioni in Unity."
+        }
+      }
+    ]
+  },
+  "portfolio": {
+    "title": { "en": "My Portfolio", "it": "Il Mio Portfolio" },
+    "description": {
+      "en": "A curated collection of my work, showcasing my skills across different domains.",
+      "it": "Una raccolta curata dei miei lavori, che mette in mostra le mie abilità in diversi ambiti."
+    },
+    "categories": [
+      { "name": { "en": "Mobile Apps", "it": "App Mobili" } },
+      { "name": { "en": "Web Platforms", "it": "Piattaforme Web" } },
+      { "name": { "en": "Games", "it": "Giochi" } },
+      { "name": { "en": "Backend/Utils", "it": "Backend/Utilità" } }
+    ],
+    "items": [
+      {
+        "id": "1",
+        "title": "FinanceFlow Mobile",
+        "category": "Mobile Apps",
+        "image": "mobile-app-1",
+        "description": {
+          "en": "An intuitive personal finance manager for iOS and Android.",
+          "it": "Un gestore di finanza personale intuitivo per iOS e Android."
+        },
+        "technologies": ["SwiftUI", "Kotlin", "Firebase"],
+        "demoUrl": null
+      },
+      {
+        "id": "2",
+        "title": "ProjectHub Dashboard",
+        "category": "Web Platforms",
+        "image": "web-platform-1",
+        "description": {
+          "en": "A collaborative project management tool for agile teams.",
+          "it": "Uno strumento collaborativo di gestione progetti per team agili."
+        },
+        "technologies": ["React", "Next.js", "Node.js", "PostgreSQL"],
+        "demoUrl": null
+      },
+      {
+        "id": "3",
+        "title": "Galaxy Raiders",
+        "category": "Games",
+        "image": "game-1",
+        "description": {
+          "en": "A fast-paced arcade space shooter with retro graphics.",
+          "it": "Uno sparatutto spaziale arcade dal ritmo frenetico con grafica retrò."
+        },
+        "technologies": ["Unity", "C#"],
+        "demoUrl": "https://play.unity.com/mg/other/webgl-builds-321034"
+      },
+      {
+        "id": "4",
+        "title": "Image Processing API",
+        "category": "Backend/Utils",
+        "image": "backend-util-1",
+        "description": {
+          "en": "A RESTful API for on-the-fly image manipulation and optimization.",
+          "it": "Un'API RESTful per la manipolazione e l'ottimizzazione delle immagini al volo."
+        },
+        "technologies": ["Go", "Docker", "Google Cloud"],
+        "demoUrl": null
+      },
+      {
+        "id": "5",
+        "title": "ConnectSphere",
+        "category": "Mobile Apps",
+        "image": "mobile-app-2",
+        "description": {
+          "en": "A social networking app focused on local communities.",
+          "it": "Un'app di social networking focalizzata sulle comunità locali."
+        },
+        "technologies": ["Flutter", "Firebase", "Dart"],
+        "demoUrl": null
+      },
+      {
+        "id": "6",
+        "title": "Artisan E-commerce",
+        "category": "Web Platforms",
+        "image": "web-platform-2",
+        "description": {
+          "en": "An e-commerce platform for handmade goods.",
+          "it": "Una piattaforma di e-commerce per prodotti artigianali."
+        },
+        "technologies": ["Vue.js", "Nuxt.js", "MongoDB"],
+        "demoUrl": null
+      }
+    ]
+  },
+  "certifications": {
+    "title": { "en": "Certifications & Qualifications", "it": "Certificazioni e Qualifiche" },
+    "description": {
+      "en": "My commitment to continuous learning and professional development.",
+      "it": "Il mio impegno per l'apprendimento continuo e lo sviluppo professionale."
+    },
+    "items": [
+      {
+        "title": { "en": "EQF Level 5 Diploma", "it": "Diploma EQF Livello 5" },
+        "issuer": { "en": "Higher Technical Institute", "it": "Istituto Tecnico Superiore" },
+        "date": "2016"
+      },
+      {
+        "title": { "en": "Salesforce Platform Developer I", "it": "Salesforce Platform Developer I" },
+        "issuer": "Salesforce",
+        "date": "2021"
+      },
+      {
+        "title": { "en": "Certified Kubernetes Application Developer", "it": "Certified Kubernetes Application Developer" },
+        "issuer": "The Linux Foundation",
+        "date": "2022"
+      }
+    ]
+  },
+  "contact": {
+    "email": "hello@digitalcraft.dev",
+    "socials": {
+      "github": {
+        "url": "https://github.com",
+        "label": "GitHub Profile"
+      },
+      "linkedin": {
+        "url": "https://linkedin.com",
+        "label": "LinkedIn Profile"
+      }
+    }
+  }
+}
